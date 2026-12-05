@@ -1,0 +1,12 @@
+test_approval (test_engine.Tests.test_approval) ... ok
+test_empty (test_engine.Tests.test_empty) ... ok
+test_hindi (test_engine.Tests.test_hindi) ... ok
+test_marathi (test_engine.Tests.test_marathi) ... ok
+test_routes (test_engine.Tests.test_routes) ... ok
+test_safety (test_engine.Tests.test_safety) ... ok
+test_unrelated (test_engine.Tests.test_unrelated) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
