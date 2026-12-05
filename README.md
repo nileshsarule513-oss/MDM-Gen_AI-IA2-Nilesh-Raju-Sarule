@@ -1,8 +1,7 @@
 # AgriVaani AI
 Nilesh Raju Sarule | PRN 202301070012 | MDM Generative AI
 
-Educational multilingual retrieval prototype. Uses curated demo replies, not a generative LLM. Reference design: supplied Krishi Mitra documentation; independent simplified implementation. Source links are referral portals, not verified bulletin citations.
-
+Educational multilingual retrieval prototype. 
 ## Run
 ```
 python -m pip install -r requirements.txt
